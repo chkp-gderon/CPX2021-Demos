@@ -1,3 +1,5 @@
+
+
 # CPX 360 2021 - Security Policy as Code: A Beginners Guide
 
 ## Overview
@@ -25,7 +27,7 @@ The security policy is defined as variable file for Ansible in YAML format (orch
 
 ```
 export VAR_mgmt_api_user="Check Point Admin User"
-export VAR_mgmt_api_password="Check Point Admin User"
+export VAR_mgmt_api_password="Check Point Admin Password"
 export VAR_mgmt_api_key="Check Point Admin API Key"      
 export VAR_mgmt_hostname="Check Secuity Management Hostname"
 export VAR_mgmt_IP="Check Secuity Management IP"
